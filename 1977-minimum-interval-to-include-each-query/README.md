@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.cn/problems/minimum-interval-to-include-each-query">1977. undefined</a></h2><h3>undefined</h3><hr>undefined
