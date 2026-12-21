@@ -53,6 +53,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [1422-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/saturnv30/leetcode/tree/main/1422-divide-array-in-sets-of-k-consecutive-numbers/) | undefined |
 | [1706-min-cost-to-connect-all-points](https://github.com/saturnv30/leetcode/tree/main/1706-min-cost-to-connect-all-points/) | undefined |
 | [1876-map-of-highest-peak](https://github.com/saturnv30/leetcode/tree/main/1876-map-of-highest-peak/) | undefined |
+| [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/saturnv30/leetcode/tree/main/1993-sum-of-all-subset-xor-totals/) | undefined |
 | [2026-merge-triplets-to-form-target-triplet](https://github.com/saturnv30/leetcode/tree/main/2026-merge-triplets-to-form-target-triplet/) | undefined |
 | [2058-concatenation-of-array](https://github.com/saturnv30/leetcode/tree/main/2058-concatenation-of-array/) | undefined |
@@ -75,6 +76,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [1094-matrix-cells-in-distance-order](https://github.com/saturnv30/leetcode/tree/main/1094-matrix-cells-in-distance-order/) | undefined |
 | [1140-distant-barcodes](https://github.com/saturnv30/leetcode/tree/main/1140-distant-barcodes/) | undefined |
 | [1422-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/saturnv30/leetcode/tree/main/1422-divide-array-in-sets-of-k-consecutive-numbers/) | undefined |
+| [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
 ## Union Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -151,6 +153,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0332-reconstruct-itinerary](https://github.com/saturnv30/leetcode/tree/main/0332-reconstruct-itinerary/) | undefined |
 | [0794-swim-in-rising-water](https://github.com/saturnv30/leetcode/tree/main/0794-swim-in-rising-water/) | undefined |
 | [1140-distant-barcodes](https://github.com/saturnv30/leetcode/tree/main/1140-distant-barcodes/) | undefined |
+| [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
 ## 半欧拉图
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -206,6 +209,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0794-swim-in-rising-water](https://github.com/saturnv30/leetcode/tree/main/0794-swim-in-rising-water/) | undefined |
+| [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -319,4 +323,8 @@ Solve problems consistently and be able to explain every solution — not just g
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1140-distant-barcodes](https://github.com/saturnv30/leetcode/tree/main/1140-distant-barcodes/) | undefined |
+## Sweep Line
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
 <!---LeetCode Topics End-->
