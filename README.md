@@ -61,6 +61,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [2058-concatenation-of-array](https://github.com/saturnv30/leetcode/tree/main/2058-concatenation-of-array/) | undefined |
 | [2201-valid-arrangement-of-pairs](https://github.com/saturnv30/leetcode/tree/main/2201-valid-arrangement-of-pairs/) | undefined |
 | [2409-number-of-increasing-paths-in-a-grid](https://github.com/saturnv30/leetcode/tree/main/2409-number-of-increasing-paths-in-a-grid/) | undefined |
+| [1000087-xiao-zhang-shua-ti-ji-hua](https://github.com/saturnv30/leetcode/tree/main/1000087-xiao-zhang-shua-ti-ji-hua/) | undefined |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,6 +215,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
 | [0794-swim-in-rising-water](https://github.com/saturnv30/leetcode/tree/main/0794-swim-in-rising-water/) | undefined |
 | [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
+| [1000087-xiao-zhang-shua-ti-ji-hua](https://github.com/saturnv30/leetcode/tree/main/1000087-xiao-zhang-shua-ti-ji-hua/) | undefined |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
