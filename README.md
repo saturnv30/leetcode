@@ -22,6 +22,7 @@ Solve problems consistently and be able to explain every solution — not just g
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
 | [0678-valid-parenthesis-string](https://github.com/saturnv30/leetcode/tree/main/0678-valid-parenthesis-string/) | undefined |
 | [0680-valid-palindrome-ii](https://github.com/saturnv30/leetcode/tree/main/0680-valid-palindrome-ii/) | undefined |
 | [0890-lemonade-change](https://github.com/saturnv30/leetcode/tree/main/0890-lemonade-change/) | undefined |
@@ -35,6 +36,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0312-burst-balloons](https://github.com/saturnv30/leetcode/tree/main/0312-burst-balloons/) | undefined |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/saturnv30/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | undefined |
 | [0332-reconstruct-itinerary](https://github.com/saturnv30/leetcode/tree/main/0332-reconstruct-itinerary/) | undefined |
+| [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
 | [0463-island-perimeter](https://github.com/saturnv30/leetcode/tree/main/0463-island-perimeter/) | undefined |
 | [0529-minesweeper](https://github.com/saturnv30/leetcode/tree/main/0529-minesweeper/) | undefined |
 | [0645-set-mismatch](https://github.com/saturnv30/leetcode/tree/main/0645-set-mismatch/) | undefined |
@@ -176,6 +178,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/saturnv30/leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | undefined |
 | [0343-integer-break](https://github.com/saturnv30/leetcode/tree/main/0343-integer-break/) | undefined |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/saturnv30/leetcode/tree/main/0375-guess-number-higher-or-lower-ii/) | undefined |
+| [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
 | [0516-longest-palindromic-subsequence](https://github.com/saturnv30/leetcode/tree/main/0516-longest-palindromic-subsequence/) | undefined |
 | [0678-valid-parenthesis-string](https://github.com/saturnv30/leetcode/tree/main/0678-valid-parenthesis-string/) | undefined |
 | [0787-sliding-puzzle](https://github.com/saturnv30/leetcode/tree/main/0787-sliding-puzzle/) | undefined |
@@ -208,6 +211,7 @@ Solve problems consistently and be able to explain every solution — not just g
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
 | [0794-swim-in-rising-water](https://github.com/saturnv30/leetcode/tree/main/0794-swim-in-rising-water/) | undefined |
 | [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
 ## Matrix
@@ -289,6 +293,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/saturnv30/leetcode/tree/main/0304-range-sum-query-2d-immutable/) | undefined |
+| [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
