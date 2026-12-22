@@ -53,6 +53,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0898-transpose-matrix](https://github.com/saturnv30/leetcode/tree/main/0898-transpose-matrix/) | undefined |
 | [0907-koko-eating-bananas](https://github.com/saturnv30/leetcode/tree/main/0907-koko-eating-bananas/) | undefined |
 | [0990-verifying-an-alien-dictionary](https://github.com/saturnv30/leetcode/tree/main/0990-verifying-an-alien-dictionary/) | undefined |
+| [1056-capacity-to-ship-packages-within-d-days](https://github.com/saturnv30/leetcode/tree/main/1056-capacity-to-ship-packages-within-d-days/) | undefined |
 | [1094-matrix-cells-in-distance-order](https://github.com/saturnv30/leetcode/tree/main/1094-matrix-cells-in-distance-order/) | undefined |
 | [1111-minimum-score-triangulation-of-polygon](https://github.com/saturnv30/leetcode/tree/main/1111-minimum-score-triangulation-of-polygon/) | undefined |
 | [1140-distant-barcodes](https://github.com/saturnv30/leetcode/tree/main/1140-distant-barcodes/) | undefined |
@@ -224,6 +225,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0658-find-k-closest-elements](https://github.com/saturnv30/leetcode/tree/main/0658-find-k-closest-elements/) | undefined |
 | [0794-swim-in-rising-water](https://github.com/saturnv30/leetcode/tree/main/0794-swim-in-rising-water/) | undefined |
 | [0907-koko-eating-bananas](https://github.com/saturnv30/leetcode/tree/main/0907-koko-eating-bananas/) | undefined |
+| [1056-capacity-to-ship-packages-within-d-days](https://github.com/saturnv30/leetcode/tree/main/1056-capacity-to-ship-packages-within-d-days/) | undefined |
 | [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
 | [1000087-xiao-zhang-shua-ti-ji-hua](https://github.com/saturnv30/leetcode/tree/main/1000087-xiao-zhang-shua-ti-ji-hua/) | undefined |
 ## Matrix
