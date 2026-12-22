@@ -38,6 +38,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0332-reconstruct-itinerary](https://github.com/saturnv30/leetcode/tree/main/0332-reconstruct-itinerary/) | undefined |
 | [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
 | [0463-island-perimeter](https://github.com/saturnv30/leetcode/tree/main/0463-island-perimeter/) | undefined |
+| [0473-matchsticks-to-square](https://github.com/saturnv30/leetcode/tree/main/0473-matchsticks-to-square/) | undefined |
 | [0529-minesweeper](https://github.com/saturnv30/leetcode/tree/main/0529-minesweeper/) | undefined |
 | [0645-set-mismatch](https://github.com/saturnv30/leetcode/tree/main/0645-set-mismatch/) | undefined |
 | [0658-find-k-closest-elements](https://github.com/saturnv30/leetcode/tree/main/0658-find-k-closest-elements/) | undefined |
@@ -185,6 +186,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0343-integer-break](https://github.com/saturnv30/leetcode/tree/main/0343-integer-break/) | undefined |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/saturnv30/leetcode/tree/main/0375-guess-number-higher-or-lower-ii/) | undefined |
 | [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
+| [0473-matchsticks-to-square](https://github.com/saturnv30/leetcode/tree/main/0473-matchsticks-to-square/) | undefined |
 | [0516-longest-palindromic-subsequence](https://github.com/saturnv30/leetcode/tree/main/0516-longest-palindromic-subsequence/) | undefined |
 | [0678-valid-parenthesis-string](https://github.com/saturnv30/leetcode/tree/main/0678-valid-parenthesis-string/) | undefined |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saturnv30/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | undefined |
@@ -257,6 +259,7 @@ Solve problems consistently and be able to explain every solution — not just g
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0473-matchsticks-to-square](https://github.com/saturnv30/leetcode/tree/main/0473-matchsticks-to-square/) | undefined |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saturnv30/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | undefined |
 | [0787-sliding-puzzle](https://github.com/saturnv30/leetcode/tree/main/0787-sliding-puzzle/) | undefined |
 | [0813-all-paths-from-source-to-target](https://github.com/saturnv30/leetcode/tree/main/0813-all-paths-from-source-to-target/) | undefined |
@@ -296,6 +299,7 @@ Solve problems consistently and be able to explain every solution — not just g
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0473-matchsticks-to-square](https://github.com/saturnv30/leetcode/tree/main/0473-matchsticks-to-square/) | undefined |
 | [0645-set-mismatch](https://github.com/saturnv30/leetcode/tree/main/0645-set-mismatch/) | undefined |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saturnv30/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | undefined |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/saturnv30/leetcode/tree/main/1993-sum-of-all-subset-xor-totals/) | undefined |
@@ -353,5 +357,6 @@ Solve problems consistently and be able to explain every solution — not just g
 ## Bitmask
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0473-matchsticks-to-square](https://github.com/saturnv30/leetcode/tree/main/0473-matchsticks-to-square/) | undefined |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saturnv30/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | undefined |
 <!---LeetCode Topics End-->
