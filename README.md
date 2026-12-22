@@ -40,6 +40,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0463-island-perimeter](https://github.com/saturnv30/leetcode/tree/main/0463-island-perimeter/) | undefined |
 | [0529-minesweeper](https://github.com/saturnv30/leetcode/tree/main/0529-minesweeper/) | undefined |
 | [0645-set-mismatch](https://github.com/saturnv30/leetcode/tree/main/0645-set-mismatch/) | undefined |
+| [0658-find-k-closest-elements](https://github.com/saturnv30/leetcode/tree/main/0658-find-k-closest-elements/) | undefined |
 | [0682-baseball-game](https://github.com/saturnv30/leetcode/tree/main/0682-baseball-game/) | undefined |
 | [0695-max-area-of-island](https://github.com/saturnv30/leetcode/tree/main/0695-max-area-of-island/) | undefined |
 | [0753-open-the-lock](https://github.com/saturnv30/leetcode/tree/main/0753-open-the-lock/) | undefined |
@@ -77,6 +78,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | ------- | ------- |
 | [0332-reconstruct-itinerary](https://github.com/saturnv30/leetcode/tree/main/0332-reconstruct-itinerary/) | undefined |
 | [0645-set-mismatch](https://github.com/saturnv30/leetcode/tree/main/0645-set-mismatch/) | undefined |
+| [0658-find-k-closest-elements](https://github.com/saturnv30/leetcode/tree/main/0658-find-k-closest-elements/) | undefined |
 | [1094-matrix-cells-in-distance-order](https://github.com/saturnv30/leetcode/tree/main/1094-matrix-cells-in-distance-order/) | undefined |
 | [1140-distant-barcodes](https://github.com/saturnv30/leetcode/tree/main/1140-distant-barcodes/) | undefined |
 | [1422-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/saturnv30/leetcode/tree/main/1422-divide-array-in-sets-of-k-consecutive-numbers/) | undefined |
@@ -155,6 +157,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0332-reconstruct-itinerary](https://github.com/saturnv30/leetcode/tree/main/0332-reconstruct-itinerary/) | undefined |
+| [0658-find-k-closest-elements](https://github.com/saturnv30/leetcode/tree/main/0658-find-k-closest-elements/) | undefined |
 | [0794-swim-in-rising-water](https://github.com/saturnv30/leetcode/tree/main/0794-swim-in-rising-water/) | undefined |
 | [1140-distant-barcodes](https://github.com/saturnv30/leetcode/tree/main/1140-distant-barcodes/) | undefined |
 | [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
@@ -214,6 +217,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/saturnv30/leetcode/tree/main/0410-split-array-largest-sum/) | undefined |
+| [0658-find-k-closest-elements](https://github.com/saturnv30/leetcode/tree/main/0658-find-k-closest-elements/) | undefined |
 | [0794-swim-in-rising-water](https://github.com/saturnv30/leetcode/tree/main/0794-swim-in-rising-water/) | undefined |
 | [0907-koko-eating-bananas](https://github.com/saturnv30/leetcode/tree/main/0907-koko-eating-bananas/) | undefined |
 | [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
@@ -283,6 +287,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/saturnv30/leetcode/tree/main/0344-reverse-string/) | undefined |
+| [0658-find-k-closest-elements](https://github.com/saturnv30/leetcode/tree/main/0658-find-k-closest-elements/) | undefined |
 | [0680-valid-palindrome-ii](https://github.com/saturnv30/leetcode/tree/main/0680-valid-palindrome-ii/) | undefined |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -336,4 +341,8 @@ Solve problems consistently and be able to explain every solution — not just g
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1977-minimum-interval-to-include-each-query](https://github.com/saturnv30/leetcode/tree/main/1977-minimum-interval-to-include-each-query/) | undefined |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0658-find-k-closest-elements](https://github.com/saturnv30/leetcode/tree/main/0658-find-k-closest-elements/) | undefined |
 <!---LeetCode Topics End-->
