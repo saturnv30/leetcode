@@ -1,3 +1,6 @@
+// 把数组里的数看成球，准备 k 个桶，每个桶的目标和是 sum / k。依次决定每个球放进哪个桶，放不下就回溯。
+
+
 class Solution {
     public boolean canPartitionKSubsets(int[] nums, int k) {
         int sum = Arrays.stream(nums).sum();
@@ -12,8 +15,8 @@ class Solution {
         if (index < 0) return true;       // 所有数都放下了
 
         for (int i = 0; i < buckets.length; i++) {
-            if (buckets[i] + nums[index] > target) continue;   // 超出目标
-            if (i > 0 && buckets[i] == buckets[i - 1]) continue; // 等价的桶
+            if (buckets[i] + nums[index] > target) continue;   // 剪枝1: 剪枝：从大到小放： 大数选择少，能更早发现死路。超出目标
+            if (i > 0 && buckets[i] == buckets[i - 1]) continue; // 剪枝2:  等价的桶 跳过相同的桶： 相邻两个桶当前和相同，放哪个都一样，只试一次。
 
             buckets[i] += nums[index];
             if (backtrack(nums, index - 1, buckets, target)) return true;
@@ -22,3 +25,4 @@ class Solution {
         return false;
     }
 }
+// 复杂度 时间最坏 O(k^n)，每个数最多尝试 k 个桶；空间 O(n + k)，来自递归栈和桶数组。
