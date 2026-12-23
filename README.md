@@ -57,6 +57,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [1094-matrix-cells-in-distance-order](https://github.com/saturnv30/leetcode/tree/main/1094-matrix-cells-in-distance-order/) | undefined |
 | [1111-minimum-score-triangulation-of-polygon](https://github.com/saturnv30/leetcode/tree/main/1111-minimum-score-triangulation-of-polygon/) | undefined |
 | [1140-distant-barcodes](https://github.com/saturnv30/leetcode/tree/main/1140-distant-barcodes/) | undefined |
+| [1418-fair-distribution-of-cookies](https://github.com/saturnv30/leetcode/tree/main/1418-fair-distribution-of-cookies/) | undefined |
 | [1422-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/saturnv30/leetcode/tree/main/1422-divide-array-in-sets-of-k-consecutive-numbers/) | undefined |
 | [1706-min-cost-to-connect-all-points](https://github.com/saturnv30/leetcode/tree/main/1706-min-cost-to-connect-all-points/) | undefined |
 | [1876-map-of-highest-peak](https://github.com/saturnv30/leetcode/tree/main/1876-map-of-highest-peak/) | undefined |
@@ -193,6 +194,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saturnv30/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | undefined |
 | [0787-sliding-puzzle](https://github.com/saturnv30/leetcode/tree/main/0787-sliding-puzzle/) | undefined |
 | [1111-minimum-score-triangulation-of-polygon](https://github.com/saturnv30/leetcode/tree/main/1111-minimum-score-triangulation-of-polygon/) | undefined |
+| [1418-fair-distribution-of-cookies](https://github.com/saturnv30/leetcode/tree/main/1418-fair-distribution-of-cookies/) | undefined |
 | [2409-number-of-increasing-paths-in-a-grid](https://github.com/saturnv30/leetcode/tree/main/2409-number-of-increasing-paths-in-a-grid/) | undefined |
 ## 括号序列
 | Problem Name | Difficulty |
@@ -265,6 +267,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saturnv30/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | undefined |
 | [0787-sliding-puzzle](https://github.com/saturnv30/leetcode/tree/main/0787-sliding-puzzle/) | undefined |
 | [0813-all-paths-from-source-to-target](https://github.com/saturnv30/leetcode/tree/main/0813-all-paths-from-source-to-target/) | undefined |
+| [1418-fair-distribution-of-cookies](https://github.com/saturnv30/leetcode/tree/main/1418-fair-distribution-of-cookies/) | undefined |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/saturnv30/leetcode/tree/main/1993-sum-of-all-subset-xor-totals/) | undefined |
 ## 有向无环图
 | Problem Name | Difficulty |
@@ -304,6 +307,7 @@ Solve problems consistently and be able to explain every solution — not just g
 | [0473-matchsticks-to-square](https://github.com/saturnv30/leetcode/tree/main/0473-matchsticks-to-square/) | undefined |
 | [0645-set-mismatch](https://github.com/saturnv30/leetcode/tree/main/0645-set-mismatch/) | undefined |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saturnv30/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | undefined |
+| [1418-fair-distribution-of-cookies](https://github.com/saturnv30/leetcode/tree/main/1418-fair-distribution-of-cookies/) | undefined |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/saturnv30/leetcode/tree/main/1993-sum-of-all-subset-xor-totals/) | undefined |
 ## Design
 | Problem Name | Difficulty |
@@ -361,4 +365,5 @@ Solve problems consistently and be able to explain every solution — not just g
 | ------- | ------- |
 | [0473-matchsticks-to-square](https://github.com/saturnv30/leetcode/tree/main/0473-matchsticks-to-square/) | undefined |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saturnv30/leetcode/tree/main/0698-partition-to-k-equal-sum-subsets/) | undefined |
+| [1418-fair-distribution-of-cookies](https://github.com/saturnv30/leetcode/tree/main/1418-fair-distribution-of-cookies/) | undefined |
 <!---LeetCode Topics End-->
